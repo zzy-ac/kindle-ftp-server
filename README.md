@@ -9,5 +9,6 @@ ftpmanager.koplugin目录下是koreader的版本，可以在koreader中开启、
 预测能在所有300ppi的6英寸kindle上正常运行，其它分辨率或尺寸的设备或新硬件的kindle设备请自行测试能否使用。
 
 ~~本程序的原理是调用kindle自带的busybox中内置的ftpd程序开启ftp服务端。~~
+
 为修复busybox中ftpd版本过低导致无法进行UTF-8中文数据显示与传输的问题,重新编译了轻量化的bftpd服务端,修复了只能主动模式的问题和中文显示的问题.
 仅限本地局域网使用，公网访问服务请自行承担风险。
