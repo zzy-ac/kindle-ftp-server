@@ -56,9 +56,9 @@ local function build_status_text()
         _("Dir: /mnt/us"),
     }
     if ip then
-        table.insert(lines, _("Link: ") .. "ftp://" .. ip .. ":21")
-        table.insert(lines, _("User: anonymous / ftp"))
-        table.insert(lines, _("Password: any or empty"))
+        table.insert(lines, _("Link: ") .. "ftp://" .. ip .. ":2121")
+        table.insert(lines, _("User: kindle"))
+        table.insert(lines, _("Password: kindle"))
     else
         table.insert(lines, _("No WiFi IP found. Check WiFi connection."))
     end
@@ -91,7 +91,7 @@ function FTPManager:addToMainMenu(menu_items)
                     os.execute("sleep 1")
                     local running = is_ftp_running()
                     UIManager:show(InfoMessage:new{
-                        text = running and _("Stop failed: port 21 still listening.")
+                        text = running and _("Stop failed: port 2121 still listening.")
                                      or _("FTP service stopped."),
                         timeout = 4,
                     })
